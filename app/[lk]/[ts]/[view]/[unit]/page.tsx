@@ -76,7 +76,7 @@ export default async function Component({ params }: Props) {
 
   return (
     <div className="flex flex-col">
-      <div className="grid grid-cols-[auto,auto,1fr,100px]">
+      <div className="grid grid-cols-[auto_auto_1fr_100px]">
         <Nav lk={lk} ts={ts} unit={unit} />
         <div />
         <div className="flex flex-row-reverse items-center pr-2">
@@ -115,7 +115,7 @@ export default async function Component({ params }: Props) {
           <Suspense
             fallback={
               <div className="flex flex-col items-stretch">
-                <div className="grid grid-cols-[50px,1fr] pt-4">
+                <div className="grid grid-cols-[50px_1fr] pt-4">
                   <div className="text-[32px]">😊</div>
                   <div>
                     <div>...</div>

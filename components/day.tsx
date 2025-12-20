@@ -44,7 +44,7 @@ const Day: React.FC<DayProps> = ({ data, day, month, bottom, right, celsius, tod
 
   return (
     <div
-      className={`overflow-hidden relative grid grid-rows-[auto,1fr] aspect-square text-[12px] sm:text-xl  ${
+      className={`overflow-hidden relative grid grid-rows-[auto_1fr] aspect-square text-[12px] sm:text-xl  ${
         today
           ? "z-10 border-t-[3px] -mt-[1.5px] border-l-[3px] -ml-[1.5px] border-r-[3px] -mr-[1.5px] border-b-[3px] -mb-[1.5px] border-gray-800 dark:border-gray-200 rounded-sm"
           : "border-t border-l border-gray-400 dark:border-gray-600"
@@ -82,7 +82,7 @@ const Day: React.FC<DayProps> = ({ data, day, month, bottom, right, celsius, tod
           </div>
         </div>
       )}
-      <div className={`grid grid-cols-[1fr,auto] sm:grid-cols-[1fr,auto] pb-4 -mt-0.5 sm:mt-0`}>
+      <div className={`grid grid-cols-[1fr_auto] sm:grid-cols-[1fr_auto] pb-4 -mt-0.5 sm:mt-0`}>
         <div className="my-auto flex flex-row-reverse items-center">
           {icon && <WeatherIcon className="inline-block px-0 sm:px-1 w-full" name={icon} />}
         </div>

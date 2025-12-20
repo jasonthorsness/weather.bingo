@@ -47,7 +47,7 @@ const Weeks: React.FC<ThreeDayProps> = ({ data, yesterday, today, tomorrow, cels
     const aqius = data.aqius;
 
     return (
-      <div className={`relative grid grid-cols-[1fr,auto] h-full p-1 aspect-square`}>
+      <div className={`relative grid grid-cols-[1fr_auto] h-full p-1 aspect-square`}>
         <div className="flex flex-row-reverse items-center">
           <WeatherIcon className="inline-block w-full" name={data.icon} />
         </div>
@@ -91,7 +91,7 @@ const Weeks: React.FC<ThreeDayProps> = ({ data, yesterday, today, tomorrow, cels
 
   return (
     <div
-      className={`grid grid-cols-[auto,1fr,1fr,1fr,1fr] grid-rows-[auto,1fr,1fr,1fr] text-nowrap py-2 `}
+      className={`grid grid-cols-[auto_1fr_1fr_1fr_1fr] grid-rows-[auto_1fr_1fr_1fr] text-nowrap py-2 `}
     >
       <div></div>
       <div className="text-sm sm:text-xl text-center pl-1 font-sans">overnight</div>

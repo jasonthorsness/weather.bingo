@@ -4,7 +4,7 @@ import { getNow, getServerTS } from "lib/ts";
 
 const pattern = /\/\d+\/(\d+)\/.+/;
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const pathname = new URL(request.url).pathname;
 
   const match = pattern.exec(pathname);

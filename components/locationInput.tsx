@@ -119,7 +119,7 @@ const Component = ({
               setSelectedLocation(z);
             }}
           >
-            <div className="grid grid-cols-[1fr,auto] relative">
+            <div className="grid grid-cols-[1fr_auto] relative">
               <Combobox.Input
                 autoFocus
                 className="block w-full rounded-md border-0 py-1.5 text-gray-900 ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-blue-600 text-base leading-6"
